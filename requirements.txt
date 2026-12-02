@@ -1,0 +1,6 @@
+openai>=1.30
+pydantic>=2.5
+python-docx>=1.1
+click>=8.1
+python-dotenv>=1.0
+pytest>=8.0
